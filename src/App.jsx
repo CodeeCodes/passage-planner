@@ -318,7 +318,7 @@ export default function App() {
             Plans stay on this device. Weather from{" "}
             <a href="https://open-meteo.com/">Open-Meteo</a>. Made by{" "}
             <a href="https://codeecodes.github.io/portfolio_2022/">Codee J Palmer</a>,
-            web developer and yacht captain.
+            former yacht captain, now in yacht management.
           </p>
         </footer>
       </main>
