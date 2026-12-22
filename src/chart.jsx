@@ -75,13 +75,14 @@ const addLayers = (map) => {
   pen.lineTo(37, 21);
   pen.lineTo(11, 21);
   pen.fill();
-  map.addImage("arrow", pen.getImageData(0, 0, 48, 48), { pixelRatio: 2 });
+  // The map style has an "arrow" of its own, so this needs another name
+  map.addImage("wind_arrow", pen.getImageData(0, 0, 48, 48), { pixelRatio: 2 });
   map.addLayer({
     id: "wind",
     type: "symbol",
     source: "wind",
     layout: {
-      "icon-image": "arrow",
+      "icon-image": "wind_arrow",
       "icon-rotate": ["get", "to"],
       "icon-rotation-alignment": "map",
       "icon-size": 1.3,
